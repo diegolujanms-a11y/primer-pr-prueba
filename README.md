@@ -1,16 +1,16 @@
 # Mi primer repositorio
 
-Bienvenido a este repositorio de practica.
+Bienvenido a este repositorio de práctica.
 
-## Objectivos
+## Objetivos
 
 - Aprender a usar GitHub
-- Fazer commits y pull requests
+- Hacer commits y pull requests
 - Colaborar con otros desarrolladores
 
-## Como contribuir
+## Cómo contribuir
 
-1. Hace un fork del repositorio
-2. Crea una rama nueva
-3. Realiza tus cambios
-4. Envia un pull request
+1. Hacé un fork del repositorio
+2. Creá una rama nueva
+3. Realizá tus cambios
+4. Enviá un pull request
